@@ -59,7 +59,7 @@ main(args: []string)
     val sc = scene_named(o.scene) match
         Some(s) -> s
         None ->
-            print(s"raytrace: no scene called '${o.scene}' -- there are 'showcase' and 'cornell'")
+            println(s"raytrace: no scene called '${o.scene}' -- there are 'showcase' and 'cornell'")
             exit(2)
 
     val settings = Settings(o.width, o.height, o.spp, o.depth, o.roulette, sc.background, 1)
@@ -70,7 +70,7 @@ main(args: []string)
         val hits = primary_hits(sc.world, cam)
         val us = (monotonic() - t0).us
         val rays = o.width * o.height
-        print(s"$rays primary rays, $hits hits, ${us / 1000} ms, ${real(rays) / real(us)} Mrays/s")
+        println(s"$rays primary rays, $hits hits, ${us / 1000} ms, ${real(rays) / real(us)} Mrays/s")
         return
 
     val pixels = render(sc.world, cam, o.threads)
@@ -80,5 +80,5 @@ main(args: []string)
     val bytes = if o.out.ends_with(".ppm") then ppm(img) else png_bytes(img).expect("cairo encodes the PNG")
 
     write_bytes(o.out, bytes.view()).expect("writing the image")
-    print(s"${o.scene} ${o.width}x${o.height} at ${o.spp} spp on ${o.threads} threads: $ms ms -> ${o.out}")
+    println(s"${o.scene} ${o.width}x${o.height} at ${o.spp} spp on ${o.threads} threads: $ms ms -> ${o.out}")
 end main
