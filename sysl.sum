@@ -1,3 +1,5 @@
 github.com/sysl-lang/cairo v0.3.4 sha256:7cb2a4f0e3bd98acd834316286f533ed5275fed6f0ec83ec0e79c2c2ca5db7a6
+github.com/sysl-lang/cairo v0.3.5 sha256:df2b88e3c475591f865915f49ac9aa74683bc4707914bed2684c99e89cdbbe5e
 github.com/sysl-lang/png v0.2.3 sha256:dfca3904935431bf4a72eb3335971b4944ee02489d443b064b507f610f0e6ebe
 github.com/sysl-lang/png v0.2.4 sha256:5cc0bad5b1aebba8e4a2c6a6a3523d9262843e21d45672a426826406ca1cb63b
+github.com/sysl-lang/png v0.2.6 sha256:cb723d73ff26bf90c6b3006181c4cb020eb5019700230fd5fcdd7e6c9d3d187d
